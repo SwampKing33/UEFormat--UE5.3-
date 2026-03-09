@@ -1,0 +1,11 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\altar-main\\altar\\plugins\\ueformat\\source\\ueformat\\thirdparty\\zstd\\common\\debug.c",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\altar-main\\altar\\plugins\\ueformat\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\ueformat\\definitions.c.h",
+            "c:\\altar-main\\altar\\plugins\\ueformat\\source\\ueformat\\thirdparty\\zstd\\common\\debug.h"
+        ]
+    }
+}

@@ -1,16 +1,13 @@
-<div align="center">
-
 # UEFormat
 
-A model and animation export format created for Unreal Engine game asset extraction. The export format is currently supported by [FortnitePorting](https://github.com/h4lfheart/FortnitePorting), [FModel](https://github.com/4sval/FModel) and [CUE4Parse](https://github.com/FabianFG/CUE4Parse).
+An UEFormat .uemodel/.ueanim importer for Unreal Engine 5
 
-</div>
+## 🔧 Installation & Usage
+1. **Download**
+2. Create a "Plugins" folder in your Unreal project
+3. Copy the "UEFormat" folder and paste it in the "Plugins" folder
+4. If your project cant be compiled automatically (message), rebuild it in visual studio
 
-## Plugins
-- [Blender](https://github.com/h4lfheart/UEFormat/tree/blender)
-- [Unreal Engine](https://github.com/h4lfheart/UEFormat/tree/unreal)
-
-## Format Specification
-- [Generic](https://github.com/h4lfheart/UEFormat/tree/master/docs/generic.md)
-- [UEModel](https://github.com/h4lfheart/UEFormat/tree/master/docs/uemodel.md)
-- [UEAnim](https://github.com/h4lfheart/UEFormat/tree/master/docs/ueanim.md)
+### Credits
+- [Marcel K.](https://marcelk.dev) (Importer)
+- https://github.com/h4lfheart (Format Specs)
