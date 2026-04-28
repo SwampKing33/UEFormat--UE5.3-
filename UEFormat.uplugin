@@ -4,7 +4,7 @@
 	"VersionName": "1.0",
 	"FriendlyName": "UEFormat",
 	"Description": "An .uemodel/.ueanim importer for Unreal Engine",
-	"Category": "Importers",
+	"Category": "Asset Import",
 	"CreatedBy": "Zain / Marcel K.",
 	"CreatedByURL": "https://github.com/KaiserM21",
 	"DocsURL": "",

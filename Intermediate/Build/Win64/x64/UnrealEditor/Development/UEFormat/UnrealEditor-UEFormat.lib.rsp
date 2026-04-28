@@ -6,7 +6,7 @@
 /NAME:"UnrealEditor-UEFormat.dll"
 /IGNORE:4221
 /NODEFAULTLIB
-"C:\Altar-main\Altar\Intermediate\Build\Win64\x64\AltarEditor\Development\UnrealEd\SharedPCH.UnrealEd.Cpp20.h.obj"
+"..\Intermediate\Build\Win64\x64\UnrealEditor\Development\UnrealEd\SharedPCH.UnrealEd.Cpp20.h.obj"
 "C:\Altar-main\Altar\Plugins\UEFormat\Intermediate\Build\Win64\x64\UnrealEditor\Development\UEFormat\Module.UEFormat.cpp.obj"
 "C:\Altar-main\Altar\Plugins\UEFormat\Intermediate\Build\Win64\x64\UnrealEditor\Development\UEFormat\debug.c.obj"
 "C:\Altar-main\Altar\Plugins\UEFormat\Intermediate\Build\Win64\x64\UnrealEditor\Development\UEFormat\entropy_common.c.obj"
@@ -46,5 +46,5 @@
 "C:\Altar-main\Altar\Plugins\UEFormat\Intermediate\Build\Win64\x64\UnrealEditor\Development\UEFormat\zstd_v05.c.obj"
 "C:\Altar-main\Altar\Plugins\UEFormat\Intermediate\Build\Win64\x64\UnrealEditor\Development\UEFormat\zstd_v06.c.obj"
 "C:\Altar-main\Altar\Plugins\UEFormat\Intermediate\Build\Win64\x64\UnrealEditor\Development\UEFormat\zstd_v07.c.obj"
-"C:\Altar-main\Altar\Plugins\UEFormat\Intermediate\Build\Win64\x64\UnrealEditor\Development\UEFormat\Default.rc2.res"
+"..\Intermediate\Build\Win64\x64\UnrealEditor\Development\Default.rc2.res"
 /OUT:"C:\Altar-main\Altar\Plugins\UEFormat\Intermediate\Build\Win64\x64\UnrealEditor\Development\UEFormat\UnrealEditor-UEFormat.lib"
